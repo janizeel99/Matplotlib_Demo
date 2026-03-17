@@ -1,0 +1,25 @@
+import matplotlib.pyplot as plt
+
+x = [1,2,3,4,5,6,7,8,9,10]
+y = [10,15,25,18,8,3,6,13,21,11]
+y1 = [4,5,6,1,2,7,15,10,9,5]
+
+plt.title('Over-Wise Runs 1 to 10')
+plt.xlabel('Overs')
+plt.ylabel('Runs')
+# plt.bar(x,y)
+# plt.pie(x or y)
+#plt.barh(x,y)
+plt.plot(x,y, marker='o', linestyle ='solid', color='b', label='India Runs')
+plt.plot(x,y1, marker='o', linestyle='solid', color='r', label='England Runs')
+plt.grid(color= 'g',linewidth = 0.9 , linestyle = 'solid')
+
+plt.subplot(2,2,1)
+plt.plot(x,y)
+plt.subplot(2,2,2)
+plt.plot(x,y1)
+
+fig = plt.figure()
+fig.add_axes()
+
+plt.show()

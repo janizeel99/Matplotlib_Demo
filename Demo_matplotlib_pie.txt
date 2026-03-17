@@ -1,0 +1,27 @@
+# import matplotlib.pyplot as plt
+
+# x = [1,2,3,4,5,6,7,8,9,10]
+# y = [10,15,25,18,8,3,6,13,21,11]
+# # y1 = [4,2,4,5,10,12,1,5,7,3]
+
+# plt.title('Over-Wise-Runs Pie Chart')
+# plt.xlabel('Over')
+# plt.ylabel('RUns')
+# plt.pie(x,y)
+# plt.show()
+# # plt.pie(x,y1)
+# # plt.show()
+
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+# x = np.array([1,2,3,4,5,6,7,8,9,10])
+y = np.array([10,15,25,18,8,3,6,13,21,11])
+# y1 = [4,2,4,5,10,12,1,5,7,3]
+mylabel= ["10","15","25","18","8","3","6","13","21","11"]
+myexplode = [0.2, 0, 0, 0]
+plt.title('Over-Wise-Runs Pie Chart')
+plt.pie(y, labels = mylabel)
+plt.legend(title = "Runs")
+plt.show()
